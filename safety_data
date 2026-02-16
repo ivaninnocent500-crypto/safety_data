@@ -1,0 +1,80 @@
+{
+  "countries": {
+    "tanzania": {
+      "police": "112",
+      "ambulance": "115",
+      "malariaRisk": "High (Prophylaxis Recommended)",
+      "yellowFever": "Required if entering from endemic zones"
+    },
+    "kenya": {
+      "police": "999",
+      "ambulance": "999",
+      "malariaRisk": "High",
+      "yellowFever": "Required"
+    },
+    "south_africa": {
+      "police": "10111",
+      "ambulance": "10177",
+      "malariaRisk": "Low/Medium (Region dependent)",
+      "yellowFever": "Not Required"
+    },
+    "zambia": {
+      "police": "991",
+      "ambulance": "992",
+      "malariaRisk": "High",
+      "yellowFever": "Recommended"
+    }
+  },
+  "destinations": [
+    {
+      "id": "serengeti",
+      "name": "Serengeti National Park",
+      "countryId": "tanzania",
+      "ranger": "+255 27 250 0630",
+      "hospital": "FAME Medical (Karatu)",
+      "riskLevel": "Medium (Wildlife)",
+      "warnings": ["Do not leave vehicle", "Tsetse fly zone", "Flash floods in rainy season"],
+      "lastUpdated": "Feb 2026"
+    },
+    {
+      "id": "kruger",
+      "name": "Kruger National Park",
+      "countryId": "south_africa",
+      "ranger": "+27 13 735 4000",
+      "hospital": "Nelspruit Mediclinic",
+      "riskLevel": "Low",
+      "warnings": ["Close windows at picnic sites", "Monkey theft risk", "Malaria in summer"],
+      "lastUpdated": "Feb 2026"
+    },
+    {
+      "id": "maasai_mara",
+      "name": "Maasai Mara National Reserve",
+      "countryId": "kenya",
+      "ranger": "+254 20 231 0640",
+      "hospital": "Nairobi Hospital (Air Evac)",
+      "riskLevel": "Medium",
+      "warnings": ["River crossings are dangerous", "Strict off-road fines", "Night driving prohibited"],
+      "lastUpdated": "Feb 2026"
+    },
+    {
+      "id": "ngorongoro",
+      "name": "Ngorongoro Crater",
+      "countryId": "tanzania",
+      "ranger": "+255 27 253 7006",
+      "hospital": "Arusha Lutheran Medical",
+      "riskLevel": "Medium",
+      "warnings": ["Steep road descent", "High altitude chill", "Baboon interactions"],
+      "lastUpdated": "Feb 2026"
+    },
+    {
+      "id": "victoria_falls",
+      "name": "Victoria Falls",
+      "countryId": "zambia",
+      "ranger": "+260 213 321122",
+      "hospital": "Victoria Falls Health Centre",
+      "riskLevel": "Low",
+      "warnings": ["Slippery paths", "Elephant crossings in town", "Scam tour guides"],
+      "lastUpdated": "Feb 2026"
+    }
+  ]
+}
